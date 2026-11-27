@@ -1,4 +1,4 @@
-import discord
+import os
 from discord.ext import commands
 
 # ═══════════════════════════════════════════
@@ -6,7 +6,7 @@ from discord.ext import commands
 # ═══════════════════════════════════════════
 
 # ⚠️ حط توكن البوت حقك هنا
-TOKEN = ""
+TOKEN = os.getenv("TOKEN")
 WELCOME_CHANNEL = "welcome-and-greet"
 
 intents = discord.Intents.all()
